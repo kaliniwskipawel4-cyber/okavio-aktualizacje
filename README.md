@@ -1,5 +1,5 @@
-# Okavio: aktualizacje
+# Okavio dla Windows
 
-Stąd program Okavio dla Windows sam pobiera nowe wersje. Każda jest podpisana, a program odrzuca pliki bez właściwego podpisu.
+**[Pobierz Okavio-Setup.exe](https://github.com/kaliniwskipawel4-cyber/okavio-aktualizacje/raw/main/Okavio-Setup.exe)**
 
-Nic nie trzeba stąd pobierać ręcznie.
+Do instalacji potrzebny jest kod. Potem program aktualizuje się sam, a każda aktualizacja jest podpisana.
